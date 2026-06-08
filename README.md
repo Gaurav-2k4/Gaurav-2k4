@@ -41,7 +41,7 @@ I’m passionate about **full-stack development, open source, and building cool 
 ## 🌐 Connect With Me
 - 💼 [LinkedIn](https://www.linkedin.com/)  
 - 🐦 [Twitter](https://twitter.com/)  
-- 📧 **your-email@example.com**  
+- 📧 **gauravprakash380@gmail.com**  
 
 ---
 
